@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FileRoom – Hesap ve Veri Silme / Account &amp; Data Deletion</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+      --safe-soft: #f0fdf4;
+      --safe-border: #bbf7d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #09090b;
+        --card: #18181b;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --accent: #38bdf8;
+        --accent-soft: #0c4a6e;
+        --danger: #f87171;
+        --danger-soft: #450a0a;
+        --danger-border: #7f1d1d;
+        --safe-soft: #052e16;
+        --safe-border: #14532d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 1.8rem;
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 32px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--border);
+      font-size: 1.35rem;
+    }
+    h3 {
+      margin-top: 22px;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+      color: var(--accent);
+    }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    ul, ol { padding-left: 22px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 16px 0 20px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .meta strong { color: var(--text); }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    .nav a {
+      background: var(--accent-soft);
+      color: var(--text);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+    .callout-danger {
+      background: var(--danger-soft);
+      border: 1px solid var(--danger-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    .callout-safe {
+      background: var(--safe-soft);
+      border: 1px solid var(--safe-border);
+      border-radius: 12px;
+      padding: 14px 18px;
+      margin: 14px 0;
+    }
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 40px 0;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 22px 18px; }
+      h1 { font-size: 1.48rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>FileRoom – Hesap ve Veri Silme / Account &amp; Data Deletion</h1>
+
+    <div class="meta">
+      <div><strong>Uygulama / Application:</strong> FileRoom - Dosya Yöneticisi (<code>com.fyapps.fileroom</code>)</div>
+      <div><strong>Geliştirici / Developer:</strong> Moo Prodüksiyon</div>
+      <div><strong>Son Güncelleme / Last Updated:</strong> Aralık 2026 (December 2026)</div>
+    </div>
+
+    <nav class="nav" aria-label="Dil seçimi">
+      <a href="#turkce">Türkçe</a>
+      <a href="#english">English</a>
+    </nav>
+
+    <section id="turkce">
+      <h2>Hesabınızı ve Verilerinizi Nasıl Silebilirsiniz?</h2>
+      <p>
+        <strong>FileRoom - Dosya Yöneticisi</strong> hesabınızı ve hesabınızla ilişkili bulut verilerini doğrudan uygulama içinden birkaç saniye içinde kalıcı olarak silebilirsiniz.
+      </p>
+
+      <h3>Uygulama İçinden Hesap Silme Adımları</h3>
+      <ol>
+        <li>Cihazınızda <strong>FileRoom</strong> uygulamasını açın ve silmek istediğiniz Google hesabıyla oturum açın.</li>
+        <li>Üst çubukta sağ üst köşede bulunan <strong>Profil</strong> simgesine dokunun.</li>
+        <li>Açılan profil menüsünün alt kısmında yer alan <strong>Hesabı Sil</strong> seçeneğine dokunun.</li>
+        <li>Ekranda görüntülenen onay penceresindeki bilgileri inceleyin ve <strong>Hesabı Kalıcı Olarak Sil</strong> butonuna dokunun.</li>
+        <li>Güvenlik gereği yakın zamanda oturum açmadıysanız, kimliğinizi doğrulamak için Google hesabınızı yeniden seçmeniz istenebilir. Onay sonrasında silme işlemi anında tamamlanır ve oturumunuz kapatılır.</li>
+      </ol>
+
+      <h3>Kalıcı Olarak Silinen Veriler</h3>
+      <div class="callout-danger">
+        Hesap silme işlemini onayladığınızda aşağıdaki veriler <strong>anında ve geri alınamaz şekilde</strong> silinir:
+        <ul>
+          <li><strong>Firebase Authentication Hesap Kaydı:</strong> Uygulama kimlik doğrulama kaydınız, kullanıcı kimliğiniz (UID) ve oturum belirteçleriniz.</li>
+          <li><strong>Cloud Firestore Kayıtları:</strong> Size ait <strong>FileRoom Contacts</strong> kişi ilişkileri (<code>fileroom_contacts</code>) ve engellenen hesaplar (<code>blocked_accounts</code>) kayıtlarınız.</li>
+          <li><strong>Yerel Uygulama Verileri:</strong> Cihazınızdaki uygulama oturumu, oda (Room) yapılandırmaları, ShareRoom/WatchList önbellekleri ve uygulama içi yerel kayıtlar.</li>
+        </ul>
+      </div>
+
+      <h3>Saklanan / Dokunulmayan Veriler ve İsteğe Bağlı Ek Adımlar</h3>
+      <div class="callout-safe">
+        <ul>
+          <li><strong>Kişisel Dosyalarınız Güvendedir:</strong> Hesap silme işlemi cihazınızdaki kişisel dosyalarınıza veya Google Drive hesabınızdaki dosyalarınıza <strong>dokunmaz ve bunları silmez</strong>.</li>
+          <li><strong>Karşılıklı Güvenlik Kayıtları:</strong> Başka bir kullanıcı tarafından aktif olarak engellenmiş bir hesap ilişkisi bulunuyorsa, karşı tarafın güvenliğini korumak amacıyla yalnızca karşı tarafın engel kuralı kendi hesabında kaldırılana kadar minimal düzeyde korunabilir; bu durumda dahi sizin kendi engel kayıtlarınız ve Authentication hesabınız silinir.</li>
+        </ul>
+      </div>
+      <ul>
+        <li><strong>İndirilen Dosyaları Temizleme (İsteğe Bağlı):</strong> Cihazınızın dosya yöneticisinden <code>Download/FileRoom</code> klasörünü dilediğiniz zaman manuel olarak silebilirsiniz.</li>
+        <li><strong>Google Drive Uygulama Klasörünü Temizleme (İsteğe Bağlı):</strong> Google Drive hesabınızdan <code>FileRoom</code> klasörünü manuel olarak kaldırabilir ve <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Hesap İzinleri</a> sayfasından FileRoom erişimini iptal edebilirsiniz.</li>
+      </ul>
+
+      <h3>Veri Saklama Süresi ve Destek</h3>
+      <p>
+        Uygulama içi <strong>Profil &gt; Hesabı Sil</strong> işlemi anında gerçekleşir; silinen hesap ve veriler için ek bir bekleme veya saklama süresi bulunmaz. Uygulamaya erişiminiz yoksa veya ek desteğe ihtiyaç duyarsanız, <strong>Google Play Store</strong> üzerindeki FileRoom geliştirici iletişim kanalı üzerinden <strong>Moo Prodüksiyon</strong> ile iletişime geçebilirsiniz.
+      </p>
+    </section>
+
+    <hr />
+
+    <section id="english">
+      <h2>How to Delete Your Account &amp; Data</h2>
+      <p>
+        You can permanently delete your <strong>FileRoom - Dosya Yöneticisi</strong> account and associated cloud data directly inside the app within seconds.
+      </p>
+
+      <h3>Steps to Delete Your Account In-App</h3>
+      <ol>
+        <li>Open the <strong>FileRoom</strong> app and sign in with the Google account you wish to delete.</li>
+        <li>Tap the <strong>Profile</strong> icon in the top-right corner of the screen.</li>
+        <li>Select <strong>Delete Account</strong> at the bottom of the Profile menu.</li>
+        <li>Review the confirmation dialog and tap <strong>Permanently Delete Account</strong>.</li>
+        <li>For security reasons, if you have not signed in recently, you may be prompted to re-authenticate with Google. Once confirmed, deletion completes immediately and you are signed out.</li>
+      </ol>
+
+      <h3>Data Permanently Deleted</h3>
+      <div class="callout-danger">
+        Upon confirmation, the following data is <strong>immediately and permanently deleted</strong>:
+        <ul>
+          <li><strong>Firebase Authentication Record:</strong> Your app authentication profile, unique user ID (UID), and active session tokens.</li>
+          <li><strong>Cloud Firestore Records:</strong> Your <strong>FileRoom Contacts</strong> records (<code>fileroom_contacts</code>) and your blocked account records (<code>blocked_accounts</code>).</li>
+          <li><strong>Local App Data:</strong> Local session state, Room configurations, ShareRoom/WatchList caches, and local app preferences on the device.</li>
+        </ul>
+      </div>
+
+      <h3>Data Not Affected &amp; Optional Cleanup</h3>
+      <div class="callout-safe">
+        <ul>
+          <li><strong>Your Personal Files Remain Safe:</strong> Deleting your FileRoom account <strong>never modifies or deletes</strong> your personal device files or your personal Google Drive files.</li>
+          <li><strong>Counterpart Safety Integrity:</strong> If another user has an active safety block against your email, that counterpart's own block flag may remain minimal until they remove it, while your own block records and Firebase Authentication account are deleted immediately.</li>
+        </ul>
+      </div>
+      <ul>
+        <li><strong>Remove Downloaded Files (Optional):</strong> You may manually delete the <code>Download/FileRoom</code> folder from your device storage at any time.</li>
+        <li><strong>Revoke Google Drive Access (Optional):</strong> You may manually delete the <code>FileRoom</code> folder in your Google Drive and revoke app access anytime via <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Permissions</a>.</li>
+      </ul>
+
+      <h3>Retention Period &amp; Support</h3>
+      <p>
+        In-app deletion via <strong>Profile &gt; Delete Account</strong> is processed immediately with no additional retention period for deleted account data. If you no longer have access to the app or need assistance, please contact <strong>Moo Prodüksiyon</strong> via the FileRoom developer listing on the <strong>Google Play Store</strong>.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
